@@ -1,0 +1,12 @@
+usbformat
+=========
+
+erase a usb drive and format it as one exfat partition.
+
+usage: usbformat DEVICE LABEL
+
+for example: usbformat /dev/sdb USB
+
+run as root. only usb drives are accepted.
+
+warning: this erases ALL data on the drive.
